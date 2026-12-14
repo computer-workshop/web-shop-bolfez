@@ -110,3 +110,26 @@
 .footer3:hover { background-color: cadetblue;border-radius: 7px ;height: 35px; width: 100px; font-size: 15px;}
 
 
+
+
+
+
+
+
+
+/* 
+صفحه ی تک نک محصولات به شکل مجزا */
+
+.pic1n0{ color: darkred; }
+.pic1n1{ width: 600px ;  height: 450px ;  border-radius: 20px ;   right: 500px;  margin: 50px; transition-duration: 0.5s;}
+.pic1n1:hover{ width: 700px ;  height: 550px ;  border-radius: 20px ;   right: 500px;  margin: 50px; transition-duration: 0.5s;}
+.pic1n2{ width: 450px ;height: 60px; border-radius: 20px; background-color: green ; font-size: 25px;transition-duration: 0.5s;}
+.pic1n2:hover{ width: 500px ;height: 70px; border-radius: 20px;color: antiquewhite; background-color: rgb(6, 76, 6) ; font-size: 25px;transition-duration: 0.5s;}
+
+.pic1n3{ width: 170px ;height: 70px; border-radius: 20px; margin: 20px;background-color: rgb(50, 90, 130); font-size: 20px;transition-duration: 0.5s;}
+.pic1n3:hover{ width: 200px ;height: 85px; border-radius: 20px; margin: 20px; color: antiquewhite; background-color: rgb(28, 51, 73); font-size: 20px;transition-duration: 0.5s;}
+
+.pic1n4{ width: 170px ;height: 70px; border-radius: 20px; margin: 20px;background-color: rgb(212, 90, 90); font-size: 20px;transition-duration: 0.5s;}
+.pic1n4:hover{ width: 200px ;height: 85px; border-radius: 20px; margin: 20px; color: antiquewhite; background-color: rgb(212, 90, 90); font-size: 20px;transition-duration: 0.5s;}
+
+.pic1n6{color: midnightblue; font-size: 30px;}
