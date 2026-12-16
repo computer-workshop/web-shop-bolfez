@@ -1,19 +1,33 @@
-.one {color: darkred; }
+.one {color: darkred; position: sticky; text-decoration: none ; border-radius: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgb(25, 137, 13);
+  
+     height: 50px;
+}
+.one a{  color: darkred; text-decoration: none; }
+.one a :hover{  color: rgb(68, 9, 9); text-decoration: none;}
 
 .chinesh-tasavir{ display: flex;
     flex-direction: row;
     justify-content: center;
     align-items: flex-start;
-    gap: 50px;px;
+    gap: 50px;
     flex-wrap: wrap;
+    margin-bottom: 50px;
 }
 
 
-   .site-header {color: blue; background-image: url(../images/header\ pic\ new.png); height: 268px ; border-radius: 35px ;}
-.header1 {color: rgb(6, 6, 8);  font-size: 20px ;background-color: gold; height: 55px; width: 165px;  border-radius: 15px ;  margin: 5px ;position: absolute; top: 7px; right: 50px;}
-.header2 { color: rgb(1, 1, 1);  font-size: 20px ;background-color: gold; height: 55px; width: 165px;  border-radius: 15px ; margin: 5px ; position: absolute; top: 74px; right: 50px;}
-.header3 {color: rgb(1, 1, 1);  font-size: 20px ; background-color: gold; height: 55px; width: 165px;  border-radius: 15px ; margin: 5px ; position: absolute; top: 141px; right: 50px;}
-.header4 {color: rgb(3, 3, 4);  font-size: 20px ; background-color: gold; height: 55px; width: 165px;  border-radius: 15px ; margin: 5px ; position: absolute; top: 208px; right: 50px;}
+   .site-header {  color: blue; background-image: url(../images/header\ pic\ new.png); height: 268px ; border-radius: 35px ; margin-bottom: 80px;}
+.header1 {color: rgb(6, 6, 8);  font-size: 20px ;background-color: gold; height: 55px; width: 165px;  border-radius: 15px ;  
+   transition-duration: 0.3s; margin: 5px ;position: absolute; top: 70px; right: 50px;}
+.header2 { color: rgb(1, 1, 1);  font-size: 20px ;background-color: gold; height: 55px; width: 165px;  border-radius: 15px ; 
+   transition-duration: 0.3s; margin: 5px ; position: absolute; top: 137px; right: 50px;}
+.header3 {color: rgb(1, 1, 1);  font-size: 20px ; background-color: gold; height: 55px; width: 165px;  border-radius: 15px ;
+   transition-duration: 0.3s; margin: 5px ; position: absolute; top: 204px; right: 50px;}
+.header4 {color: rgb(3, 3, 4);  font-size: 20px ; background-color: gold; height: 55px; width: 165px;  border-radius: 15px ;
+   transition-duration: 0.3s; margin: 5px ; position: absolute; top: 271px; right: 50px;}
 
 
 
@@ -22,10 +36,14 @@
 
 
 
-.header1:hover { background-color: darkgoldenrod; height: 60px; width: 180px;  border-radius: 15px ;  margin: 5px ;position: absolute; top: 7px; right: 50px;}
-.header2:hover { background-color: darkgoldenrod; height: 60px; width: 180px;  border-radius: 15px ; margin: 5px ; position: absolute; top: 74px; right: 50px; }
-.header3:hover { background-color: darkgoldenrod; height: 60px; width: 180px;  border-radius: 15px ; margin: 5px ;position: absolute; top: 141px; right: 50px; }
-.header4:hover { background-color: darkgoldenrod; height: 60px; width: 180px;  border-radius: 15px ; margin: 5px ;  position: absolute; top: 208px; right: 50px;}
+.header1:hover { background-color: darkgoldenrod; height: 60px; width: 180px;  border-radius: 15px ;
+  transition-duration: 0.3s; color: rgb(255, 255, 255);  margin: 5px ;position: absolute; top: 70px; right: 50px;}
+.header2:hover { background-color: darkgoldenrod; height: 60px; width: 180px;  border-radius: 15px ;
+  transition-duration: 0.3s; color: rgb(255, 255, 255); margin: 5px ; position: absolute; top: 137px; right: 50px; }
+.header3:hover { background-color: darkgoldenrod; height: 60px; width: 180px;  border-radius: 15px ;
+  transition-duration: 0.3s; color: rgb(255, 255, 255); margin: 5px ;position: absolute; top: 204px; right: 50px; }
+.header4:hover { background-color:  darkgoldenrod;height: 60px; width: 180px;  border-radius: 15px ;
+ transition-duration: 0.3s; color: rgb(255, 255, 255);  margin: 5px ;  position: absolute; top: 271px; right: 50px;}
 
 
 
@@ -40,53 +58,71 @@
    .nine{width: 325px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
 
 
-.two1 {width: 290px ; height: 35px; border-radius: 10px;  background-color: forestgreen;font-size: 15px; }
-.three1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px; }
-.four1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px; }
-.five1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px; }
-.four1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px; }
-.six1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px; }
-.seven1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px; }
-.eight1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px; }
-.nine1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px; }
+.two1 {width: 290px ; height: 35px; border-radius: 10px;  background-color: forestgreen;font-size: 15px; transition-duration: 0.3s;}
+.three1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px; transition-duration: 0.3s;}
+.four1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px; transition-duration: 0.3s;}
+.five1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px;transition-duration: 0.3s; }
+.four1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px;transition-duration: 0.3s; }
+.six1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px; transition-duration: 0.3s;}
+.seven1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px; transition-duration: 0.3s;}
+.eight1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px; transition-duration: 0.3s;}
+.nine1 {width: 290px ; height: 35px; border-radius: 10px; background-color: forestgreen;font-size: 15px; transition-duration: 0.3s;}
 
 
-.two1:hover {width: 315px ; height: 40px; border-radius: 10px;  background-color: darkgreen;font-size: 15px; }
-.three1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px; }
-.four1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px; }
-.five1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px; }
-.four1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px; }
-.six1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px; }
-.seven1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px; }
-.eight1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px; }
-.nine1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px; }
-
-
-
-.two2 {width: 325px ; height: 225px ; border-radius: 10px ;  display: inline-flex;  flex-direction: column;align-items: center;margin: 0px;}
-.three2{width: 325px ;  height: 225px ;border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
-.four2{width: 325px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
-.four2{width: 325px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
-.five2{width: 325px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
-.six2{width: 325px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
-   .seven2 {width: 325px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
-   .eight2 {width: 325px ; height: 225px ; border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
-   .nine2{width: 325px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
-
-
-.two2:hover {width: 335px ; height: 225px ; border-radius: 10px ;  display: inline-flex;  flex-direction: column;align-items: center;margin: 0px;}
-.three2:hover{width: 335px ;  height: 225px ;border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
-.four2:hover{width: 335px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
-.four2:hover{width: 335px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
-.five2:hover{width: 335px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
-.six2:hover{width: 335px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
-   .seven2:hover {width: 335px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
-   .eight2:hover {width: 335px ; height: 225px ; border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
-   .nine2:hover{width: 335px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;}
+.two1:hover {width: 315px ; height: 40px; border-radius: 10px;  background-color: darkgreen;font-size: 15px; transition-duration: 0.3s;   color: blanchedalmond;}
+.three1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px;transition-duration: 0.3s;    color: blanchedalmond;}
+.four1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px;transition-duration: 0.3s;    color: blanchedalmond;}
+.five1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px; transition-duration: 0.3s;   color: blanchedalmond;}
+.four1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px; transition-duration: 0.3s;   color: blanchedalmond;}
+.six1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px; transition-duration: 0.3s;   color: blanchedalmond;}
+.seven1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px;transition-duration: 0.3s;   color: blanchedalmond; }
+.eight1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px;transition-duration: 0.3s;    color: blanchedalmond;}
+.nine1:hover {width: 315px ; height: 40px; border-radius: 10px; background-color: darkgreen;font-size: 15px;transition-duration: 0.3s;    color: blanchedalmond;}
 
 
 
+.two2 {width: 325px ; height: 225px ; border-radius: 10px ;  display: inline-flex;  flex-direction: column;align-items: center;margin: 0px;
+  transition-duration: 0.3s;}
+.three2{width: 325px ;  height: 225px ;border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;
+  transition-duration: 0.3s;}
+.four2{width: 325px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;
+  transition-duration: 0.3s;}
+.four2{width: 325px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;
+  transition-duration: 0.3s;}
+.five2{width: 325px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;
+   color: blanchedalmond;   transition-duration: 0.3s;}
+.six2{width: 325px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;
+  transition-duration: 0.3s;}
+   .seven2 {width: 325px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;
+     transition-duration: 0.3s;}
+   .eight2 {width: 325px ; height: 225px ; border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;
+     transition-duration: 0.3s;}
+   .nine2{width: 325px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;
+     transition-duration: 0.3s;}
 
+
+.two2:hover {width: 335px ; height: 225px ; border-radius: 10px ;  display: inline-flex;  flex-direction: column;align-items: center;margin: 0px;
+ transition-duration: 0.3s;}
+.three2:hover{width: 335px ;  height: 225px ;border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px; 
+   transition-duration: 0.3s;}
+.four2:hover{width: 335px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;
+   transition-duration: 0.3s;}
+.four2:hover{width: 335px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;
+   transition-duration: 0.3s;}
+.five2:hover{width: 335px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;
+   transition-duration: 0.3s;}
+.six2:hover{width: 335px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;
+   transition-duration: 0.3s;}
+   .seven2:hover {width: 335px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;
+      transition-duration: 0.3s;}
+   .eight2:hover {width: 335px ; height: 225px ; border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;
+      transition-duration: 0.3s;}
+   .nine2:hover{width: 335px ;height: 225px ;  border-radius: 10px ;display: inline-flex;   flex-direction: column;align-items: center;margin: 0px;
+      transition-duration: 0.3s;}
+
+
+
+.chinesh-tasavir{margin-bottom:80px;}
 
 
 
