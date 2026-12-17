@@ -157,15 +157,329 @@
 صفحه ی تک نک محصولات به شکل مجزا */
 
 .pic1n0{ color: darkred; }
-.pic1n1{ width: 600px ;  height: 450px ;  border-radius: 20px ;   right: 500px;  margin: 50px; transition-duration: 0.5s;}
-.pic1n1:hover{ width: 700px ;  height: 550px ;  border-radius: 20px ;   right: 500px;  margin: 50px; transition-duration: 0.5s;}
-.pic1n2{ width: 450px ;height: 60px; border-radius: 20px; background-color: green ; font-size: 25px;transition-duration: 0.5s;}
-.pic1n2:hover{ width: 500px ;height: 70px; border-radius: 20px;color: antiquewhite; background-color: rgb(6, 76, 6) ; font-size: 25px;transition-duration: 0.5s;}
+.pic1n1{ max-width:  600px ;  height:  450px ;  border-radius: 20px ;   right: 500px;  margin: 50px; transition-duration: 0.5s;}
+/* .pic1n1:hover{ width:  700px ;  height:  550px ;  border-radius: 20px ;   right: 500px;  margin: 50px; transition-duration: 0.5s;} */
+.pic1n2{ width:  450px ;height:  60px; border-radius: 20px; background-color: green ; font-size: 25px;transition-duration: 0.5s;}
+.pic1n2:hover{ width:  500px ;height:  70px; border-radius: 20px;color: antiquewhite; background-color: rgb(6, 76, 6) ; font-size: 25px;transition-duration: 0.5s;}
 
-.pic1n3{ width: 170px ;height: 70px; border-radius: 20px; margin: 20px;background-color: rgb(50, 90, 130); font-size: 20px;transition-duration: 0.5s;}
-.pic1n3:hover{ width: 200px ;height: 85px; border-radius: 20px; margin: 20px; color: antiquewhite; background-color: rgb(28, 51, 73); font-size: 20px;transition-duration: 0.5s;}
+.pic1n3{ width: 170px ;height:  70px; border-radius: 20px; margin: 20px;background-color: rgb(50, 90, 130); font-size: 20px;transition-duration: 0.5s;}
+.pic1n3:hover{ width:  200px ;height:  85px; border-radius: 20px; margin: 20px; color: antiquewhite; background-color: rgb(28, 51, 73); font-size: 20px;transition-duration: 0.5s;}
 
-.pic1n4{ width: 170px ;height: 70px; border-radius: 20px; margin: 20px;background-color: rgb(212, 90, 90); font-size: 20px;transition-duration: 0.5s;}
-.pic1n4:hover{ width: 200px ;height: 85px; border-radius: 20px; margin: 20px; color: antiquewhite; background-color: rgb(212, 90, 90); font-size: 20px;transition-duration: 0.5s;}
+.pic1n4{ width:  170px ;height:  70px; border-radius: 20px; margin: 20px;background-color: rgb(212, 90, 90); font-size: 20px;transition-duration: 0.5s;}
+.pic1n4:hover{ width:  200px ;height:  85px; border-radius: 20px; margin: 20px; color: antiquewhite; background-color: rgb(212, 90, 90); font-size: 20px;transition-duration: 0.5s;}
 
 .pic1n6{color: midnightblue; font-size: 30px;}
+
+
+ٰ.similar-section {
+    margin: 50px auto;
+    width: 90%;
+}
+
+.similar-section h2 {
+    color: #315c3b;
+    margin-bottom: 20px;
+}
+
+.similar-slider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 15px 5px 25px;
+    scroll-behavior: smooth;
+}
+
+.similar-card {
+    flex: 0 0 220px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.similar-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.similar-card h3 {
+    color: #315c3b;
+}
+
+.similar-card a {
+    display: inline-block;
+    background-color: #315c3b;
+    color: white;
+    padding: 9px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+سبد خریید */
+
+
+
+/* تنظیمات کلی صفحه سبد خرید */
+.cart-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    direction: rtl;
+}
+
+.cart-container h1 {
+    text-align: center;
+    color: #315c3b;
+    font-size: 32px;
+}
+
+.cart-description {
+    text-align: center;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+
+/* هر محصول در سبد خرید */
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+
+    padding: 20px;
+    margin-bottom: 15px;
+
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+
+/* تصویر محصول */
+.cart-product-image {
+    width: 100px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* اطلاعات محصول */
+.cart-product-info {
+    flex: 1;
+}
+
+.cart-product-info h2 {
+    font-size: 18px;
+    color: #315c3b;
+}
+
+.cart-product-info p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* دکمه های تعداد */
+.quantity-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.quantity-box button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    background-color: #315c3b;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+/* جمع قیمت محصول */
+.item-total {
+    color: #315c3b;
+    min-width: 140px;
+}
+
+
+/* دکمه حذف */
+.remove-btn {
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 15px;
+    cursor: pointer;
+}
+
+
+/* ادامه خرید */
+.continue-shopping {
+    display: inline-block;
+    margin: 15px 0 30px;
+    padding: 12px 22px;
+
+    background-color: #315c3b;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+
+/* خلاصه سفارش */
+.order-summary {
+    width: 350px;
+    max-width: 100%;
+    margin-right: auto;
+
+    padding: 25px;
+    background-color: #f5f5ed;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+
+.order-summary h2 {
+    color: #315c3b;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 18px 0;
+    font-size: 14px;
+}
+
+.final-price {
+    border-top: 1px solid #ccc;
+    padding-top: 18px;
+    font-size: 17px;
+    color: #315c3b;
+}
+
+
+/* دکمه پرداخت */
+.payment-btn {
+    display: block;
+    text-align: center;
+
+    background-color: #315c3b;
+    color: white;
+
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 8px;
+    margin-top: 25px;
+
+    transition: 0.3s;
+}
+
+.payment-btn:hover {
+    background-color: #1d4028;
+}
+
+
+/* بخش سبد خالی */
+#cart-empty {
+    display: none;
+    text-align: center;
+    padding: 30px;
+}
+
+
+/* لینک های هدر */
+.cart-header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.cart-logo {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.cart-nav {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.cart-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.cart-nav a.active {
+    background-color: gold;
+    color: #222;
+}
+
+
+/* نمایش مناسب در موبایل */
+@media (max-width: 700px) {
+
+    .cart-item {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .cart-product-info {
+        flex-basis: 100%;
+    }
+
+    .item-total {
+        min-width: auto;
+    }
+
+    .order-summary {
+        margin: 20px auto;
+    }
+
+    .cart-header {
+        flex-direction: column;
+    }
+
+}
