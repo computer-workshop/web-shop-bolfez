@@ -123,8 +123,20 @@ text-shadow: #222;
 
 
 .chinesh-tasavir{margin-bottom:80px;}
-
-
+.free {
+    position: absolute;
+    top: 18px;
+    right: 12px;
+    z-index: 2;
+    background-color: #8e14df;
+    color: white;
+    padding: 9px 13px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    transform: rotate(5deg);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
 
 
 
@@ -711,7 +723,7 @@ body {
     }
 
 }
-
+/* discount-stamp */
 
 /* نمایش در موبایل */
 
