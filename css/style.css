@@ -146,6 +146,62 @@
 .footer3:hover { background-color: cadetblue;border-radius: 7px ;height: 35px; width: 100px; font-size: 15px;}
 
 
+/* مزایای فروشگاه */
+
+.footer-benefits {
+    width: 60%;
+    height: 80px;
+    display: flex;
+    direction: rtl;
+   text-align: left;
+    gap: 30px;
+    padding: 30px 5%;
+    margin: 0 auto 30px;
+    background-color:rgb(17, 52, 41);
+    border-radius: 15px;
+}
+.footer-benefits:hover{
+width: 60%;
+    height: 80px;
+    display: flex;
+    direction: rtl;
+   text-align: left;
+    gap: 30px;
+    padding: 30px 5%;
+    margin: 0 auto 30px;
+    background-color: rgb(17, 52, 41);
+    border-radius: 15px;
+       border: 2px solid;
+ border-color: #d6b85d;
+ box-shadow: 10px , 25px , 10 ,color(srgb rgb(63, 59, 59) rgb(107, 108, 107) rgb(174, 225, 206));
+
+}
+
+
+.benefit-item {
+    text-align: center;
+    color: white;
+    padding: 15px 10px;
+}
+
+.benefit-icon {
+    font-size: 35px;
+  
+}
+
+.benefit-item h3 {
+    color: #f5d77c;
+    font-size: 16px;
+margin: 0;
+}
+
+.benefit-item p {
+    color: #eeeeee;
+    font-size: 12px;
+    line-height: 2;
+    margin: 0;
+}
+
 
 
 
@@ -169,6 +225,10 @@
 .pic1n4:hover{ width:  200px ;height:  85px; border-radius: 20px; margin: 20px; color: antiquewhite; background-color: rgb(212, 90, 90); font-size: 20px;transition-duration: 0.5s;}
 
 .pic1n6{color: midnightblue; font-size: 30px;}
+
+
+
+
 
 
 ٰ.similar-section {
@@ -222,7 +282,298 @@
 
 
 
+/* محصولات تخفیفی */
 
+
+/* بخش تخفیف های ویژه */
+
+.offers-section {
+    width: 92%;
+    max-width: 1250px;
+    margin: 60px auto;
+}
+
+
+/* عنوان بخش */
+
+.offers-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.offers-heading > span {
+    display: inline-block;
+    background-color: #e8f0df;
+    color: #315c3b;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.offers-heading h2 {
+    color: #315c3b;
+    font-size: 28px;
+    margin: 15px 0 10px;
+}
+
+.offers-heading p {
+    color: #858585;
+    font-size: 14px;
+}
+
+
+/* چیدمان چهار محصول */
+
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* کادر هر محصول */
+
+.offer-card {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    background-color: white;
+    border: 1px solid #eeeeee;
+    border-radius: 16px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.offer-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(49, 92, 59, 0.15);
+    border-color: #d6b85d;
+}
+
+
+/* مهر تخفیف */
+
+.discount-stamp {
+    position: absolute;
+    top: 18px;
+    right: 12px;
+    z-index: 2;
+    background-color: #d93636;
+    color: white;
+    padding: 9px 13px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    transform: rotate(5deg);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+/* تصویر محصول */
+
+.offer-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+    background-color: #f2f2ed;
+    margin-bottom: 15px;
+
+}
+
+
+/* نام محصول */
+
+.offer-card h3 {
+    color: #315c3b;
+    font-size: 17px;
+    margin: 12px 0;
+}
+
+
+/* توضیحات */
+
+.offer-description {
+    min-height: 45px;
+    color: #858585;
+    font-size: 12px;
+    line-height: 2;
+}
+
+
+/* قیمت قبلی و درصد تخفیف */
+
+.price-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    margin: 18px 0 12px;
+}
+
+.old-price {
+    color: #999999;
+    font-size: 13px;
+    text-decoration: line-through;
+}
+
+.discount-percent {
+    background-color: #ffe6e6;
+    color: #d93636;
+    padding: 5px 9px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* قیمت جدید */
+
+.new-price {
+    color: #315c3b;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.new-price small {
+    font-size: 12px;
+    font-weight: normal;
+}
+
+
+/* دکمه ها */
+
+.offer-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.details-button,
+.cart-button {
+    width: 100%;
+    min-height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+/* دکمه توضیحات */
+
+.details-button {
+    background-color: #f0f3eb;
+    color: #315c3b;
+    border: 1px solid #dce5d5;
+    text-decoration: none;
+}
+
+.details-button:hover {
+    background-color: #dce9d5;
+}
+
+
+/* دکمه افزودن به سبد */
+
+.cart-button {
+    border: none;
+    background-color: #315c3b;
+    color: white;
+}
+
+.cart-button:hover {
+    background-color: #d3aa42;
+    color: #263c2b;
+}
+
+
+/* نمایش در تبلت */
+
+@media screen and (max-width: 950px) {
+
+    .offers-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* نمایش در موبایل */
+
+@media screen and (max-width: 550px) {
+
+    .offers-section {
+        width: 94%;
+        margin: 40px auto;
+    }
+
+    .offers-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .offer-card {
+        padding: 10px;
+    }
+
+    .offer-image {
+        height: 130px;
+    }
+
+    .offer-card h3 {
+        font-size: 14px;
+    }
+
+    .old-price {
+        font-size: 11px;
+    }
+
+    .discount-percent {
+        font-size: 10px;
+        padding: 5px;
+    }
+
+    .new-price {
+        font-size: 16px;
+    }
+
+    .details-button,
+    .cart-button {
+        font-size: 10px;
+        padding: 8px 4px;
+    }
+
+    .discount-stamp {
+        top: 13px;
+        right: 8px;
+        font-size: 10px;
+        padding: 7px;
+    }
+
+    .offers-heading h2 {
+        font-size: 22px;
+    }
+
+}
+
+
+/* تنظیمات جلوگیری از بیرون زدن محتوا */
+
+.offers-section,
+.offers-grid,
+.offer-card {
+    box-sizing: border-box;
+    max-width: 100%;
+}
 
 
 
@@ -483,3 +834,7 @@
     }
 
 }
+
+
+
+
