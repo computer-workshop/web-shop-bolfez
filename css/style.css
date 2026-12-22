@@ -878,6 +878,14 @@ body {
 
 
 
+
+
+
+
+
+
+
+
 /* 
 سبد خریید */
 
@@ -1127,3 +1135,254 @@ body {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* پرداخت تنظیمات کلی صفحه */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Tahoma, sans-serif;
+    background-color: #f7f8f3;
+    color: #333;
+    direction: rtl;
+}
+
+/* سربرگ صفحه */
+header {
+    background-color: #315c3b;
+    color: #f5d77c;
+    text-align: center;
+    padding: 25px 10px;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+/* محدوده اصلی فرم */
+main {
+    width: 90%;
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+/* فرم */
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e8e5d8;
+}
+
+/* عنوان فیلدها */
+form > label,
+fieldset legend {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #315c3b;
+    margin-bottom: 10px;
+}
+
+/* فیلدهای ورودی */
+form > input,
+form > select,
+form > textarea {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 22px;
+    border: 1px solid #d8d8d8;
+    border-radius: 9px;
+    background-color: #fafafa;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* حالت انتخاب فیلد */
+form > input:focus,
+form > select:focus,
+form > textarea:focus {
+    border-color: #315c3b;
+    background-color: white;
+    box-shadow: 0 0 5px rgba(49, 92, 59, 0.2);
+}
+
+/* کادر نشانی */
+form > textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+/* روش ارسال */
+fieldset {
+    border: 1px solid #d8d8d8;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 25px;
+}
+
+fieldset label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 20px 5px 0;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+fieldset input {
+    accent-color: #315c3b;
+    width: 17px;
+    height: 17px;
+}
+
+/* دکمه ثبت سفارش */
+form button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: #315c3b;
+    color: white;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #24452c;
+    transform: translateY(-2px);
+}
+
+/* نمایش مناسب در موبایل */
+@media (max-width: 500px) {
+    form {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    fieldset label {
+        display: flex;
+        margin-right: 0;
+    }
+}
+.pay1{background-color:  #315c3b; height: 35px; border-radius: 10px; direction: rtl; text-align: center; color: white;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+.chebedonam {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f7f8f3;
+    font-family: Tahoma, sans-serif;
+    direction: rtl;
+}
+
+.success-page {
+    width: 90%;
+    max-width: 550px;
+    padding: 45px 30px;
+    background-color: white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e8e5d8;
+}
+
+.success-page h1 {
+    color: #315c3b;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.success-page p {
+    color: #666;
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+/* لینک‌های صفحه */
+.success-page a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 13px 20px;
+    margin: 7px;
+    border-radius: 9px;
+    background-color: #315c3b;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.success-page a:hover {
+    background-color: #24452c;
+    transform: translateY(-3px);
+}
+
+/* موبایل */
+@media (max-width: 500px) {
+    .success-page {
+        padding: 30px 18px;
+    }
+
+    .success-page h1 {
+        font-size: 21px;
+    }
+
+    .success-page a {
+        display: block;
+        margin: 12px 0;
+    }
+}
