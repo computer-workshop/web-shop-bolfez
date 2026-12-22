@@ -1,138 +1,184 @@
+
+
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
-      <link rel="icon" href="/images/Screenshot 2026-12-04 220132.png">
+    <link rel="icon" href="/images/Screenshot 2026-12-04 220132.png">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shahdastan | شهدستان</title>
-    <link rel="stylesheet" href="/css/style.css"> 
+    <title>مشخصات محصول | شهدستان</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/product-page.css">
 </head>
+
 <body>
-  
-<center class="one"  >   <a href="/index.html" ><h1>Shahdastan | شهدستان </h1></a>  </center>
+
+   <center class="one"  >   <a href="/index.html" ><h1>Shahdastan | شهدستان </h1></a>  </center>
 
 
 
-<div class="pic1n5">
-    <center>
+    <main class="product-container">
 
-        <img class="pic1n1"   title="تصویر شیره انگور"   alt="تصویر شیره انگور"   src="/images/pic1.webp">
-    
- 
-</center>
-    
-<center><h2>شیره انگور</h2></center>
-<center><h3>
+        <!-- بخش اصلی محصول -->
+        <section class="product-details">
 
-   <br> شیره انگور یا دوشاب، عصارهٔ غلیظ و شیرینِ حاصل از جوشاندن آب انگور است که در آشپزی ایرانی و 
-   <br> طب سنتی کاربرد فراوان دارد و سرشار از آهن، کلسیم، منیزیم و ویتامین‌    
+            <!-- تصویر محصول -->
+            <div class="product-image">
+                <img src="/images/pic1.webp" alt="شیره انگور">
+            </div>
 
+            <!-- اطلاعات خرید -->
+            <div class="product-info">
 
- <br> شیره انگور یک چاشنی و شیرین‌کننده طبیعی است که از تغلیظ آب انگور به‌دست می‌آید. در بسیاری از مناطق ایران به آن «دوشاب»
- <br>  نیز گفته می‌شود. رنگ آن بسته به نوع انگور و مدت پخت، از روشن تا قهوه‌ای تیره متغیر است. 
-</h3></center>
+                <h2></h2>
+<!-- 
+  <div class="price-area">
+                <span class="old-price"> ۲۰۰۰ تومان</span>
+                <span class="discount-percent">۳۰٪ تخفیف</span>
+            </div> -->
 
-<center>
-<h4>
-  <br> خواص شیره انگور
-<br>  بر اساس منابع تغذیه و طب سنتی، شیره انگور دارای خواص زیر است:
+                <p class="product-price">
+                    <span>قیمت:   <b>۶۳۵ تومان</b></span>
+                    
+                </p>
 
-تقویت استخوان‌ها به دلیل کلسیم بالا. 
+                <p class="stock">
+                    وضعیت موجودی:
+                    <span>موجود</span>
+                </p>
 
-درمان کم‌خونی به‌علت آهن فراوان. 
+                <!-- انتخاب تعداد -->
+                <div class="quantity-box">
+                    <label for="quantity">تعداد:</label>
 
-کمک به هضم و رفع یبوست. 
+                    <select id="quantity" name="quantity">
+                        <option value="1">۱ عدد</option>
+                        <option value="2">۲ عدد</option>
+                        <option value="3">۳ عدد</option>
+                        <option value="4">۴ عدد</option>
+                        <option value="5">۵ عدد</option>
+                    </select>
+                </div>
 
-<br>  افزایش انرژی و رفع خستگی.
-تقویت سیستم ایمنی و سلامت پوست.
-مفید برای دوران بارداری و کودکان.
-بهبود خواب و کاهش اضطراب.
-کمک به سلامت کبد و مغز.
-<br>این شیره طبعی گرم و تر دارد و بهترین مصلح آن تخم ریحان است.
- افراد گرم‌مزاج باید در مصرف آن اعتدال داشته باشند. 
+                <button class="add-cart" type="button">
+                    افزودن به سبد خرید
+                </button>
 
-طرز تهیه شیره انگور (نسخه خانگی بدون خاک)
-<br>روش خانگی شامل مراحل زیر است:
-
-انتخاب انگور رسیده و شیرین.
-له‌کردن و گرم‌کردن انگور برای آزاد شدن آب.
-صاف‌کردن کامل آب انگور.
-<br>جوشاندن و گرفتن کف.
-تغلیظ حدود ۲ ساعت تا رسیدن به قوام شیره.
-این روش بدون افزودن شکر یا خاک سفید انجام می‌شود. 
-</h4></center>
-
-
-<center class="pic1n6"><br>:خرید شیره انگور
-</center>
+            </div>
+        </section>
 
 
+        <!-- توضیحات محصول -->
+        <section class="description-section">
+
+            <h2>توضیحات محصول </h2>
+
+<h3>  شیره انگور یکی از فرآورده‌های سنتی و طبیعی انگور است که از جوشاندن و تغلیظ آب انگور به دست می‌آید. این محصول با رنگی تیره و بافتی غلیظ، طعمی شیرین و دلچسب دارد و از گذشته تاکنون جایگاه ویژه‌ای در سفره‌های ایرانی داشته است.
+
+شیره انگور حاوی قندهای طبیعی انگور و برخی مواد معدنی است و به‌عنوان یک شیرین‌کننده طبیعی در تهیه انواع خوراکی‌ها و دسرها مورد استفاده قرار می‌گیرد.
+
+شیره انگور شهدستان با طعم اصیل و عطر دلپذیر خود، انتخابی خوشمزه برای وعده صبحانه و میان‌وعده است. می‌توانید آن را همراه با ارده، کره، نان تازه یا در تهیه انواع شیرینی‌ها و دسرهای خانگی استفاده کنید.
+
+برای حفظ کیفیت و طعم طبیعی محصول، آن را در ظرف دربسته و در محیطی خشک و خنک نگهداری کنید.   </h3>
 
 
-<center>
-    
-    
-    <button class="pic1n2"> افزودن به سبدخرید</button></center>
+            <p class="product-description">
 
-<center> 
-    <a href="/index.html">  
-    <button class="pic1n3">صفحه اصلی</button></a>
-    
-    <a href="/cart.html">  
-    <button class="pic1n4">سبد خرید</button> </a>
-</center></div>
+            </p>
+
+        </section>
 
 
-<!-- محصولات پیشنهادی -->
-<section class="similar-section">
+        <!-- جدول مشخصات -->
+        <section class="specifications-section">
 
-    <h2>محصولات پیشنهادی</h2>
+            <h2>مشخصات محصول</h2>
 
-    <div class="similar-slider">
+            <table class="specifications-table">
 
-        <div class="similar-card">
-            <img src="../images/pic2.jpg" alt="شیره سیب">
-            <h3>شیره سیب</h3>
-            <a href="./page2.html">مشاهده محصول</a>
-        </div>
+                <tr>
+                    <th>مشخصات</th>
+                    <th>توضیحات</th>
+                    
+                </tr>
 
-        <div class="similar-card">
-            <img src="../images/pic3.webp" alt="ارده شکلاتی">
-            <h3>ارده شکلاتی</h3>
-            <a href="./page3.html">مشاهده محصول</a>
-        </div>
+                <tr>
+                    <td>نام محصول</td>
+                    <td> <b> شیره انگور </b> </td>
+                </tr>
 
-        <div class="similar-card">
-            <img src="../images/pic4.webp" alt="عسل">
-            <h3>عسل</h3>
-            <a href="./page4.html">مشاهده محصول</a>
-        </div>
+                <tr>
+                    <td>نوع محصول</td>
+                    <td> <b>  محلی</b></td>
+                </tr>
 
-        <div class="similar-card">
-            <img src="../images/pic5.webp" alt="گرده گل">
-            <h3>گرده گل</h3>
-            <a href="./page5.html">مشاهده محصول</a>
-        </div>
+                <tr>
+                    <td>وزن</td>
+                    <td> <b> ۱ کیلو</b> </td>
+                </tr>
 
-        <div class="similar-card">
-            <img src="../images/pic6.webp" alt="مربا سیب">
-            <h3>مربا سیب</h3>
-            <a href="./page6.html">مشاهده محصول</a>
-        </div>
+                <tr>
+                    <td>ترکیبات</td>
+                    <td><b>آب انگور؛ خاک سفید  </b></td>
+                </tr>
 
-        <div class="similar-card">
-            <img src="../images/pic7.webp" alt="مربا به">
-            <h3>مربا به</h3>
-            <a href="./page7.html">مشاهده محصول</a>
-        </div>
+                <tr>
+                    <td>روش نگهداری</td>
+                    <td><b>در یخچال</b></td>
+                </tr>
 
-    </div>
+                <tr>
+                    <td>وضعیت موجودی</td>
+                    <td>موجود</td>
+                </tr>
 
-</section>
+            </table>
+
+        </section>
+
+
+        <!-- محصولات پیشنهادی -->
+        <section class="similar-section">
+
+            <h2>محصولات پیشنهادی </h2>
+
+            <div class="similar-slider">
+
+                <div class="similar-card">
+                    <img src="/images/pic5.webp" alt=" گرده گل">
+                    <h3> گرده گل</h3>
+                    <a href="/products/page5.html">مشاهده محصول</a>
+                </div>
+
+                <div class="similar-card">
+                    <img src="/images/pic2.jpg" alt="شیره سیب">
+                    <h3>شیره سیب</h3>
+                    <a href="/products/page2.html">مشاهده محصول</a>
+                </div>
+
+                <div class="similar-card">
+                    <img src="/images/pic3.webp" alt="ارده شکلاتی">
+                    <h3>ارده شکلاتی</h3>
+                    <a href="/products/page3.html">مشاهده محصول</a>
+                </div>
+
+                <div class="similar-card">
+                    <img src="/images/pic4.webp" alt="عسل">
+                    <h3>عسل</h3>
+                    <a href="/products/page4.html">مشاهده محصول</a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
 
 
 
-   
+
 <footer class="site-footer">
 
     <div >
@@ -146,13 +192,13 @@
     <div">
       <center class="footer-links"><h3>دسترسی سریع</h3></center>  
     <center>  <a href="/index.html"><button class="footer1">صفحه اصلی</button></a>
-        <a href="products.html"><button class="footer2">محصولات</button></a>
-        <a href="cart.html"> <button class="footer3">سبدخرید</button></a></center>  
+        <a href="/products.html"><button class="footer2">محصولات</button></a>
+        <a href="/cart.html"> <button class="footer3">سبدخرید</button></a></center>  
     </div>
 
     <div class="footer-contact">
        <center> <h3>ارتباط با ما</h3></center>
-    <center> <p >ایمیل:abolfazl87eskamdari87@gmail.com </p> </center>    
+    <center> <b>  شماره دانشجویی:405521036 / ابوالفضل اسکندری  </b> </center>    
       <center><p>تلفن : 09920927088</p></center>  
     </div>
 
@@ -162,7 +208,7 @@
 </center>
 </footer>
 
-
-
 </body>
 </html>
+
+

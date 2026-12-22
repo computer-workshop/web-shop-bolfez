@@ -1,117 +1,184 @@
+
+
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
-      <link rel="icon" href="/images/Screenshot 2026-12-04 220132.png">
+    <link rel="icon" href="/images/Screenshot 2026-12-04 220132.png">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shahdastan | شهدستان</title>
-    <link rel="stylesheet" href="/css/style.css"> 
+    <title>مشخصات محصول | شهدستان</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/product-page.css">
 </head>
+
 <body>
-  <center class="one"  >   <a href="/index.html" ><h1>Shahdastan | شهدستان </h1></a>  </center>
 
-<div class="pic1n5">
-    <center>
-
-        <img class="pic1n1"  title="تصویر  عسل"   alt="تصویر عسل "  src="/images/pic4.webp">
-    
- 
-</center>
-    
-<div style="text-align: center; direction: rtl; line-height: 2.2;">
-
-
-<h2>عسل؛ شیرینی ناب و طبیعی طبیعت 🍯</h2>
-
-<p>عسل یکی از خوش‌طعم‌ترین و محبوب‌ترین فرآورده‌های طبیعی است که با عطر دلنشین و طعم شیرین خود، جایگاه ویژه‌ای در سفره‌های ایرانی دارد. این خوراکی دوست‌داشتنی با تنوع رنگ، عطر و مزه، می‌تواند انتخابی دلچسب برای علاقه‌مندان به طعم‌های طبیعی باشد.</p>
-
-<h3>طعم شیرین و عطر دلپذیر</h3>
-
-<p>هر نوع عسل ویژگی‌های خاص خود را دارد و می‌تواند از نظر رنگ، غلظت و عطر با انواع دیگر متفاوت باشد. همین تنوع باعث شده است عسل برای سلیقه‌های گوناگون جذاب و دوست‌داشتنی باشد.</p>
-
-<h3>همراهی خوشمزه برای صبحانه</h3>
-
-<p>می‌توانید عسل را همراه با نان تازه، کره، خامه یا ارده میل کنید و از یک صبحانه شیرین و لذت‌بخش لذت ببرید. همچنین عسل برای شیرین کردن چای، تهیه دسر، کیک و انواع خوراکی‌های خانگی کاربرد دارد.</p>
-
-<h3>شیرینی طبیعی برای لحظه‌های خوشمزه</h3>
-
-<p>عسل با طعم خاص و عطر طبیعی خود، گزینه‌ای جذاب برای افرادی است که به خوراکی‌های شیرین و فرآورده‌های طبیعی علاقه دارند. یک قاشق عسل می‌تواند طعمی دلنشین به میان‌وعده‌ها و خوراکی‌های روزانه شما اضافه کند.</p>
-
-<h3>شهدستان؛ طعم شیرین طبیعت در سفره شما 🍯</h3>
-
-</div>
-
-<center class="pic1n6"><br>:خرید  عسل 
-</center>
+   <center class="one"  >   <a href="/index.html" ><h1>Shahdastan | شهدستان </h1></a>  </center>
 
 
 
+    <main class="product-container">
 
-<center>
-    
-    
-    <button class="pic1n2"> افزودن به سبدخرید</button></center>
+        <!-- بخش اصلی محصول -->
+        <section class="product-details">
 
-<center> 
-    <a href="/index.html">  
-    <button class="pic1n3">صفحه اصلی</button></a>
-    
-    <a href="/cart.html">  
-    <button class="pic1n4">سبد خرید</button> </a>
-</center></div>
+            <!-- تصویر محصول -->
+            <div class="product-image">
+                <img src="/images/pic4.webp" alt=" عسل">
+            </div>
 
+            <!-- اطلاعات خرید -->
+            <div class="product-info">
 
-<!-- محصولات پیشنهادی -->
-<section class="similar-section">
+                <h2></h2>
+<!-- 
+  <div class="price-area">
+                <span class="old-price"> ۲۰۰۰ تومان</span>
+                <span class="discount-percent">۳۰٪ تخفیف</span>
+            </div> -->
 
-    <h2>محصولات پیشنهادی</h2>
+                <p class="product-price">
+                    <span>قیمت:   <b>۱۲۳۰ تومان</b></span>
+                    
+                </p>
 
-    <div class="similar-slider">
+                <p class="stock">
+                    وضعیت موجودی:
+                    <span>موجود</span>
+                </p>
 
-        <div class="similar-card">
-            <img src="../images/pic2.jpg" alt="شیره سیب">
-            <h3>شیره سیب</h3>
-            <a href="./page2.html">مشاهده محصول</a>
-        </div>
+                <!-- انتخاب تعداد -->
+                <div class="quantity-box">
+                    <label for="quantity">تعداد:</label>
 
-        <div class="similar-card">
-            <img src="../images/pic3.webp" alt="ارده شکلاتی">
-            <h3>ارده شکلاتی</h3>
-            <a href="./page3.html">مشاهده محصول</a>
-        </div>
+                    <select id="quantity" name="quantity">
+                        <option value="1">۱ عدد</option>
+                        <option value="2">۲ عدد</option>
+                        <option value="3">۳ عدد</option>
+                        <option value="4">۴ عدد</option>
+                        <option value="5">۵ عدد</option>
+                    </select>
+                </div>
 
-        <div class="similar-card">
-            <img src="../images/pic1.webp" alt="شیره انگور">
-            <h3>شیره انگور</h3>
-            <a href="./page1.html">مشاهده محصول</a>
-        </div>
+                <button class="add-cart" type="button">
+                    افزودن به سبد خرید
+                </button>
 
-        <div class="similar-card">
-            <img src="../images/pic5.webp" alt="گرده گل">
-            <h3>گرده گل</h3>
-            <a href="./page5.html">مشاهده محصول</a>
-        </div>
-
-        <div class="similar-card">
-            <img src="../images/pic6.webp" alt="مربا سیب">
-            <h3>مربا سیب</h3>
-            <a href="./page6.html">مشاهده محصول</a>
-        </div>
-
-        <div class="similar-card">
-            <img src="../images/pic7.webp" alt="مربا به">
-            <h3>مربا به</h3>
-            <a href="./page7.html">مشاهده محصول</a>
-        </div>
-
-    </div>
-
-</section>
+            </div>
+        </section>
 
 
+        <!-- توضیحات محصول -->
+        <section class="description-section">
+
+            <h2>توضیحات محصول </h2>
+
+<h3>عسل یکی از ارزشمندترین فرآورده‌های طبیعی زنبور عسل است که از شهد گل‌ها تهیه می‌شود و به دلیل طعم شیرین، عطر دلپذیر و بافت غلیظ خود، از محبوبیت زیادی برخوردار است. رنگ، عطر و طعم عسل می‌تواند با توجه به نوع گل‌ها و منطقه برداشت متفاوت باشد.
+
+عسل حاوی قندهای طبیعی و ترکیبات متنوعی مانند آنزیم‌ها، مواد معدنی و آنتی‌اکسیدان‌ها است و از گذشته تاکنون جایگاه ویژه‌ای در سبد غذایی خانواده‌ها داشته است.
+
+عسل شهدستان انتخابی خوش‌طعم برای وعده صبحانه و میان‌وعده است. می‌توانید آن را همراه با نان، کره، ارده، شیر و انواع دمنوش‌ها میل کنید یا در تهیه دسرها و شیرینی‌های خانگی از آن استفاده کنید.
+
+برای حفظ عطر، طعم و کیفیت طبیعی عسل، آن را در ظرف دربسته و در محیطی خشک و دور از نور مستقیم خورشید نگهداری کنید.</h3>
 
 
-   
+            <p class="product-description">
+
+            </p>
+
+        </section>
+
+
+        <!-- جدول مشخصات -->
+        <section class="specifications-section">
+
+            <h2>مشخصات محصول</h2>
+
+            <table class="specifications-table">
+
+                <tr>
+                    <th>مشخصات</th>
+                    <th>توضیحات</th>
+                    
+                </tr>
+
+                <tr>
+                    <td>نام محصول</td>
+                    <td> <b> عسل، </b> </td>
+                </tr>
+
+                <tr>
+                    <td>نوع محصول</td>
+                    <td> <b>  محلی</b></td>
+                </tr>
+
+                <tr>
+                    <td>وزن</td>
+                    <td> <b> ۱ کیلو</b> </td>
+                </tr>
+
+                <tr>
+                    <td>ترکیبات</td>
+                    <td><b>عسل  </b></td>
+                </tr>
+
+                <tr>
+                    <td>روش نگهداری</td>
+                    <td><b>در یخچال</b></td>
+                </tr>
+
+                <tr>
+                    <td>وضعیت موجودی</td>
+                    <td>موجود</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+
+        <!-- محصولات پیشنهادی -->
+        <section class="similar-section">
+
+            <h2>محصولات پیشنهادی </h2>
+
+            <div class="similar-slider">
+
+                <div class="similar-card">
+                    <img src="/images/pic1.webp" alt="شیره انگور">
+                    <h3>شیره انگور</h3>
+                    <a href="/products/page1.html">مشاهده محصول</a>
+                </div>
+
+                <div class="similar-card">
+                    <img src="/images/pic2.jpg" alt="شیره سیب">
+                    <h3>شیره سیب</h3>
+                    <a href="/products/page2.html">مشاهده محصول</a>
+                </div>
+
+                <div class="similar-card">
+                    <img src="/images/pic3.webp" alt="ارده شکلاتی">
+                    <h3>ارده شکلاتی</h3>
+                    <a href="/products/page3.html">مشاهده محصول</a>
+                </div>
+
+                <div class="similar-card">
+                    <img src="/images/pic8.webp" alt="رب انار">
+                    <h3>رب انار</h3>
+                    <a href="/products/page8.html">مشاهده محصول</a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+
 <footer class="site-footer">
 
     <div >
@@ -125,13 +192,13 @@
     <div">
       <center class="footer-links"><h3>دسترسی سریع</h3></center>  
     <center>  <a href="/index.html"><button class="footer1">صفحه اصلی</button></a>
-        <a href="products.html"><button class="footer2">محصولات</button></a>
-        <a href="cart.html"> <button class="footer3">سبدخرید</button></a></center>  
+        <a href="/products.html"><button class="footer2">محصولات</button></a>
+        <a href="/cart.html"> <button class="footer3">سبدخرید</button></a></center>  
     </div>
 
     <div class="footer-contact">
        <center> <h3>ارتباط با ما</h3></center>
-    <center> <p >ایمیل:abolfazl87eskamdari87@gmail.com </p> </center>    
+    <center> <b>  شماره دانشجویی:405521036 / ابوالفضل اسکندری  </b> </center>    
       <center><p>تلفن : 09920927088</p></center>  
     </div>
 
@@ -143,3 +210,5 @@
 
 </body>
 </html>
+
+
