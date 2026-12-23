@@ -12,177 +12,267 @@
 
     <center class="one"  >   <a href="/index.html" ><h1>Shahdastan | شهدستان </h1></a>  </center>
 
-<header class="products-header">
-    <h1>محصولات شهدستان</h1>
-    <p>طبیعت را با طعم اصیل تجربه کنید</p>
-</header>
 
 <main class="products-container">
 
-    <section class="category">
+    <h1>محصولات شهدستان</h1>
+    <p>محصولات طبیعی و باکیفیت شهدستان</p>
 
-        <button class="category-btn" onclick="toggleCategory(this)">
+    <!-- Search -->
+    <div class="search-box">
+        <input type="text" id="search"
+        placeholder="جستجوی محصولات...">
+    </div>
+
+    <!-- Categories -->
+    <div class="filters">
+
+        <button data-category="all">همه محصولات</button>
+
+        <button data-category="honey">
             عسل و فرآورده‌های زنبورعسل
-            <span>＋</span>
         </button>
 
-        <div class="category-content">
-            <div class="product-grid">
-
-                <div class="product-card">
-                    <img src="" alt="عسل طبیعی">
-                    <h3>عسل طبیعی</h3>
-                    <p>توضیحات محصول را اینجا بنویسید.</p>
-                    <button>مشاهده محصول</button>
-                </div>
-
-                <div class="product-card">
-                    <img src="" alt="ژل رویال">
-                    <h3>ژل رویال</h3>
-                    <p>توضیحات محصول را اینجا بنویسید.</p>
-                    <button>مشاهده محصول</button>
-                </div>
-
-                <div class="product-card">
-                    <img src="" alt="گرده گل">
-                    <h3>گرده گل</h3>
-                    <p>توضیحات محصول را اینجا بنویسید.</p>
-                    <button>مشاهده محصول</button>
-                </div>
-
-            </div>
-        </div>
-
-    </section>
-
-
-    <section class="category">
-
-        <button class="category-btn" onclick="toggleCategory(this)">
+        <button data-category="syrup">
             شیره‌ها
-            <span>＋</span>
         </button>
 
-        <div class="category-content">
-            <div class="product-grid">
-
-                <div class="product-card">
-                    <img src="" alt="شیره انگور">
-                    <h3>شیره انگور</h3>
-                    <p>توضیحات محصول را اینجا بنویسید.</p>
-                    <button>مشاهده محصول</button>
-                </div>
-
-                <div class="product-card">
-                    <img src="" alt="شیره انگور سفید">
-                    <h3>شیره انگور سفید</h3>
-                    <p>توضیحات محصول را اینجا بنویسید.</p>
-                    <button>مشاهده محصول</button>
-                </div>
-
-                <div class="product-card">
-                    <img src="" alt="شیره سیب">
-                    <h3>شیره سیب</h3>
-                    <p>توضیحات محصول را اینجا بنویسید.</p>
-                    <button>مشاهده محصول</button>
-                </div>
-
-            </div>
-        </div>
-
-    </section>
-
-
-    <section class="category">
-
-        <button class="category-btn" onclick="toggleCategory(this)">
+        <button data-category="butter">
             کره‌ها و ارده
-            <span>＋</span>
         </button>
 
-        <div class="category-content">
-            <div class="product-grid">
-
-                <div class="product-card">
-                    <img src="" alt="کره بادام زمینی">
-                    <h3>کره بادام زمینی</h3>
-                    <p>توضیحات محصول را اینجا بنویسید.</p>
-                    <button>مشاهده محصول</button>
-                </div>
-
-                <div class="product-card">
-                    <img src="" alt="ارده شکلاتی">
-                    <h3>ارده شکلاتی</h3>
-                    <p>توضیحات محصول را اینجا بنویسید.</p>
-                    <button>مشاهده محصول</button>
-                </div>
-
-            </div>
-        </div>
-
-    </section>
-
-
-    <section class="category">
-
-        <button class="category-btn" onclick="toggleCategory(this)">
+        <button data-category="oil">
             روغن‌های طبیعی
-            <span>＋</span>
         </button>
 
-        <div class="category-content">
-            <div class="product-grid">
-
-                <div class="product-card">
-                    <img src="" alt="روغن زیتون">
-                    <h3>روغن زیتون</h3>
-                    <p>توضیحات محصول را اینجا بنویسید.</p>
-                    <button>مشاهده محصول</button>
-                </div>
-
-            </div>
-        </div>
-
-    </section>
-
-
-    <section class="category">
-
-        <button class="category-btn" onclick="toggleCategory(this)">
+        <button data-category="jam">
             مربا و محصولات جانبی
-            <span>＋</span>
         </button>
 
-        <div class="category-content">
-            <div class="product-grid">
+    </div>
 
-                <div class="product-card">
-                    <img src="" alt="مربا سیب">
-                    <h3>مربا سیب</h3>
-                    <p>توضیحات محصول را اینجا بنویسید.</p>
-                    <button>مشاهده محصول</button>
-                </div>
 
-                <div class="product-card">
-                    <img src="" alt="مربا به">
-                    <h3>مربا به</h3>
-                    <p>توضیحات محصول را اینجا بنویسید.</p>
-                    <button>مشاهده محصول</button>
-                </div>
+    <!-- Products -->
 
-                <div class="product-card">
-                    <img src="" alt="رب انار">
-                    <h3>رب انار</h3>
-                    <p>توضیحات محصول را اینجا بنویسید.</p>
-                    <button>مشاهده محصول</button>
-                </div>
+    <div class="product-grid">
 
-            </div>
-        </div>
+        <!-- Honey -->
 
-    </section>
+        <article class="product-card"
+        data-id="1" data-category="honey">
+
+            <a href="/products/page3.html">
+                <img 
+                 src="/images/pic3.webp" alt="عسل طبیعی">
+                <h3>عسل</h3>
+            </a>
+
+       
+            <p>قیمت: ۱۲۳۰ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </article>
+
+
+        <article class="product-card"
+        data-id="2" data-category="honey">
+
+            <a href="/products/page9.html">
+                <img 
+                 src="/images/pic9.jpg" alt="ژل رویال">
+                <h3>ژل رویال</h3>
+            </a>
+
+      
+            <p>قیمت: ۱۷۰۰ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </article>
+
+
+        <article class="product-card"
+        data-id="3" data-category="honey">
+
+            <a href="/products/page5.html">
+                <img 
+                 src="/images/pic5.webp" alt="گرده گل">
+                <h3>گرده گل</h3>
+            </a>
+
+        
+            <p>قیمت: ۲۵۰ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </article>
+
+
+        <!-- Syrups -->
+
+        <article class="product-card"
+        data-id="4" data-category="syrup">
+
+            <a href="/products/page1.html">
+                <img 
+                 src="/images/pic1.webp" alt="شیره انگور">
+                <h3>شیره انگور</h3>
+            </a>
+
+            
+            <p>قیمت: ۶۳۵ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </article>
+
+
+        <article class="product-card"
+        data-id="5" data-category="syrup">
+
+            <a href="/products/page12.html">
+                <img 
+                 src="/images/pic12.webp" alt="شیره انگور سفید">
+                <h3>شیره انگور سفید</h3>
+            </a>
+
+         
+            <p>قیمت: ۳۱۵ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </article>
+
+
+        <article class="product-card"
+        data-id="6" data-category="syrup">
+
+            <a href="/products/page2.html">
+                <img 
+                 src="/images/pic2.jpg" alt="شیره سیب">
+                <h3>شیره سیب</h3>
+            </a>
+
+   
+            <p>قیمت: ۴۲۰ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </article>
+
+
+        <!-- Butter -->
+
+        <article class="product-card"
+        data-id="7" data-category="butter">
+
+            <a href="/products/page10.html">
+                <img 
+                 src="/images/pic10.jpg" alt="کره بادام زمینی">
+                <h3>کره بادام زمینی</h3>
+            </a>
+
+            
+            <p>قیمت: ۶۰۰ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </article>
+
+
+        <article class="product-card"
+        data-id="8" data-category="butter">
+
+            <a href="/products/page3.html">
+                <img 
+                 src="/images/pic3.webp" alt="ارده شکلاتی">
+                <h3>ارده شکلاتی</h3>
+            </a>
+
+        
+            <p>قیمت: ۷۹۰ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </article>
+
+
+        <!-- Oil -->
+
+        <article class="product-card"
+        data-id="9" data-category="oil">
+
+            <a href="/products/page11.html">
+                <img 
+                 src="/images/pic11.jpg" alt="روغن زیتون">
+                <h3>روغن زیتون</h3>
+            </a>
+
+            
+            <p>قیمت: ۶۰۰ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </article>
+
+
+        <!-- Jam -->
+
+        <article class="product-card"
+        data-id="10" data-category="jam">
+
+            <a href="/products/page6.html">
+                <img 
+                 src="/images/pic6.webp" alt="مربا سیب">
+                <h3>مربا سیب</h3>
+            </a>
+
+
+            <p>قیمت: ۳۴۰ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </article>
+
+
+        <article class="product-card"
+        data-id="11" data-category="jam">
+
+            <a href="/products/page7.html">
+                <img 
+                 src="/images/pic7.webp" alt="مربا به">
+                <h3>مربا به</h3>
+            </a>
+
+            <p>قیمت: ۳۹۰ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </article>
+
+
+        <article class="product-card"
+        data-id="12" data-category="jam">
+
+            <a href="/products/page8.html">
+                <img 
+                 src="/images/pic8.webp" alt="رب انار">
+                <h3>رب انار</h3>
+            </a>
+
+            
+            
+            <p>قیمت: ۴۱۰ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </article>
+
+    </div>
 
 </main>
+
 
 <footer class="site-footer">
 
