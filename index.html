@@ -28,7 +28,11 @@
         <a href="index.html"><button class="header1"> صفحه اصلی</button></a>
         <a href="product.html"> <button class="header2">محصولات</button></a>
         <a href="orders.html">  <button class="header3">سفارش‌های من</button></a>
-        <a href="cart.html">  <button class="header4"> سبد خرید</button></a>
+        <a href="cart.html">  <button class="header4"> <span id="cart-count">0</span>  محصول در سبد خرید</button></a>
+         <!-- <a href="./cart.html" class="header4">
+    <span id="cart-count">0</span>
+    سبد خرید
+</a> -->
 
 
     </nav></center> 
@@ -119,7 +123,9 @@
     <div class="offers-grid">
 
         <!-- محصول اول -->
-        <div class="offer-card">
+        <div class="offer-card" data-id="1"
+     data-name="شیره انگور"
+     data-price="635">
 
             <div class="free"> ارسال رایگان</div>
 
@@ -149,7 +155,7 @@
                     توضیحات
                 </a>
 
-                <button type="button" class="cart-button">
+                <button type="button"  class="cart-button add-to-cart">
                     <span>🛒</span>
                     افزودن به سبد خرید
                 </button>
@@ -160,7 +166,9 @@
 
 
         <!-- محصول دوم -->
-        <div class="offer-card">
+        <div class="offer-card"data-id="2"
+     data-name="شیره سیب"
+     data-price="420">
 
             <div class="free">ارسال رایگان</div>
 
@@ -190,7 +198,7 @@
                     توضیحات
                 </a>
 
-                <button type="button" class="cart-button">
+                <button type="button"  class="cart-button add-to-cart">
                     <span>🛒</span>
                     افزودن به سبد خرید
                 </button>
@@ -201,7 +209,10 @@
 
 
         <!-- محصول سوم -->
-        <div class="offer-card">
+        <div class="offer-card"
+        data-id="3"
+     data-name="ارده شکلاتی"
+     data-price="790">
 
             <div class="free">ارسال رایگان</div>
 
@@ -230,7 +241,7 @@
                     توضیحات
                 </a>
 
-                <button type="button" class="cart-button">
+                <button type="button"  class="cart-button add-to-cart">
                     <span>🛒</span>
                     افزودن به سبد خرید
                 </button>
@@ -241,7 +252,10 @@
 
 
         <!-- محصول چهارم -->
-        <div class="offer-card">
+        <div class="offer-card"
+        data-id="4"
+     data-name=" عسل"
+     data-price="1230">
 
             <div class="free">ارسال رایگان</div>
 
@@ -268,7 +282,7 @@
                     توضیحات
                 </a>
 
-                <button type="button" class="cart-button">
+                <button type="button"  class="cart-button add-to-cart">
                     <span>🛒</span>
                     افزودن به سبد خرید
                 </button>
@@ -280,7 +294,10 @@
 
 
         <!-- محصول پنجم -->
-        <div class="offer-card">
+        <div class="offer-card"
+        data-id="5"
+     data-name=" گرده گل"
+     data-price="250">
 
             <div class="free">ارسال رایگان</div>
 
@@ -309,7 +326,7 @@
                     توضیحات
                 </a>
 
-                <button type="button" class="cart-button">
+                <button type="button"  class="cart-button add-to-cart">
                     <span>🛒</span>
                     افزودن به سبد خرید
                 </button>
@@ -321,7 +338,10 @@
 
 
         <!-- محصول شیشم -->
-        <div class="offer-card">
+        <div class="offer-card"
+        data-id="6"
+     data-name="مربا سیب "
+     data-price="340">
 
             <div class="free">ارسال رایگان</div>
 
@@ -350,7 +370,7 @@
                     توضیحات
                 </a>
 
-                <button type="button" class="cart-button">
+                <button type="button"  class="cart-button add-to-cart">
                     <span>🛒</span>
                     افزودن به سبد خرید
                 </button>
@@ -364,7 +384,10 @@
 
         
         <!-- محصول سوم -->
-        <div class="offer-card">
+        <div class="offer-card"
+        data-id="7"
+     data-name="مربابه "
+     data-price="390">
 
             <div class="free">ارسال رایگان</div>
 
@@ -393,7 +416,7 @@
                     توضیحات
                 </a>
 
-                <button type="button" class="cart-button">
+                <button type="button"  class="cart-button add-to-cart">
                     <span>🛒</span>
                     افزودن به سبد خرید
                 </button>
@@ -407,7 +430,10 @@
 
         
         <!-- محصول سوم -->
-        <div class="offer-card">
+        <div class="offer-card"
+        data-id="8"
+     data-name="رب انار "
+     data-price="410">
 
             <div class="free">ارسال رایگان</div>
 
@@ -436,7 +462,7 @@
                     توضیحات
                 </a>
 
-                <button type="button" class="cart-button">
+                <button type="button"  class="cart-button add-to-cart">
                     <span>🛒</span>
                     افزودن به سبد خرید
                 </button>
@@ -468,7 +494,8 @@
 
 <section class="offers-section">
 
-    <div class="offers-heading">
+    <div class="offers-heading"
+>
         <span>پیشنهادهای ویژه شهدستان</span>
         <h2 >تخفیف‌های شیرین و استثنایی  </h2>
         <p>محصولات طبیعی را با قیمت ویژه تهیه کنید.</p>
@@ -478,7 +505,10 @@
     <div class="offers-grid">
 
         <!-- محصول اول -->
-        <div class="offer-card">
+        <div class="offer-card"
+        data-id="9"
+     data-name="ژل رویال "
+     data-price="1700">
 
             <div class="discount-stamp">تخفیف ویژه</div>
 
@@ -508,7 +538,7 @@
                     توضیحات
                 </a>
 
-                <button type="button" class="cart-button">
+                <button type="button"  class="cart-button add-to-cart">
                     <span>🛒</span>
                     افزودن به سبد خرید
                 </button>
@@ -519,7 +549,10 @@
 
 
         <!-- محصول دوم -->
-        <div class="offer-card">
+        <div class="offer-card"
+        data-id="10"
+     data-name="کره بادام "
+     data-price="600">
 
             <div class="discount-stamp">تخفیف ویژه</div>
 
@@ -549,7 +582,7 @@
                     توضیحات
                 </a>
 
-                <button type="button" class="cart-button">
+                <button type="button"  class="cart-button add-to-cart">
                     <span>🛒</span>
                     افزودن به سبد خرید
                 </button>
@@ -560,7 +593,10 @@
 
 
         <!-- محصول سوم -->
-        <div class="offer-card">
+        <div class="offer-card"
+        data-id="11"
+     data-name=" روغن زیتون"
+     data-price="600">
 
             <div class="discount-stamp">تخفیف ویژه</div>
 
@@ -589,7 +625,7 @@
                     توضیحات
                 </a>
 
-                <button type="button" class="cart-button">
+                <button type="button"  class="cart-button add-to-cart">
                     <span>🛒</span>
                     افزودن به سبد خرید
                 </button>
@@ -600,7 +636,10 @@
 
 
         <!-- محصول چهارم -->
-        <div class="offer-card">
+        <div class="offer-card"
+        data-id="12"
+     data-name="شیره سفید"
+     data-price="315">
 
             <div class="discount-stamp">تخفیف ویژه</div>
 
@@ -627,7 +666,7 @@
                     توضیحات
                 </a>
 
-                <button type="button" class="cart-button">
+                <button type="button"  class="cart-button add-to-cart">
                     <span>🛒</span>
                     افزودن به سبد خرید
                 </button>
