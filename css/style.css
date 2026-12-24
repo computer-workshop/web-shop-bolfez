@@ -1494,3 +1494,123 @@ form button:hover {
     }
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
+/* صفحه سفارش‌های من */
+
+.orders-header {
+    text-align: center;
+    background-color: #315c3b;
+    color: white;
+    padding: 35px 15px;
+    border-radius: 15px;
+    margin: 25px auto;
+    width: 90%;
+}
+
+.orders-header h1 {
+    color: #f5d77c;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.orders-header p {
+    font-size: 14px;
+    line-height: 2;
+}
+
+.orders-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.orders-container h2 {
+    color: #315c3b;
+    margin-bottom: 25px;
+}
+
+.orders-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.orders-table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+}
+
+.orders-table th {
+    background-color: #315c3b;
+    color: white;
+    padding: 18px 12px;
+    font-size: 15px;
+}
+
+.orders-table td {
+    padding: 18px 12px;
+    border-bottom: 1px solid #eee;
+    color: #444;
+    font-size: 14px;
+}
+
+.orders-table tbody tr:hover {
+    background-color: #f8f5e9;
+}
+
+.empty-orders {
+    color: #888;
+    padding: 25px 10px;
+    font-size: 14px;
+}
+
+.back-home {
+    display: inline-block;
+    margin: 30px auto;
+    padding: 12px 25px;
+    background-color: #315c3b;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    background-color: #d6b85d;
+    color: #222;
+}
+
+/* تنظیمات صفحه برای موبایل */
+
+@media (max-width: 600px) {
+
+    .orders-header h1 {
+        font-size: 22px;
+    }
+
+    .orders-container {
+        width: 95%;
+    }
+
+    .orders-table th,
+    .orders-table td {
+        padding: 12px 8px;
+        font-size: 12px;
+    }
+
+}
