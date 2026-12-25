@@ -14,8 +14,29 @@
 </head>
 
 <body>
+<header class="one">
 
-   <center class="one"  >   <a href="/index.html" ><h1>Shahdastan | شهدستان </h1></a>  </center>
+    <button id="toggle-menu" class="menu-toggle" aria-label="باز کردن منو">
+        ☰
+    </button>
+
+    <a href="/index.html">
+        <h1>Shahdastan | شهدستان</h1>
+    </a>
+
+</header>
+
+<nav id="nav-main" class="nav-main">
+    <button id="close-menu" class="close-menu">×</button>
+ <a href="../index.html">صفحه اصلی</a>
+    <a href="../product.html">محصولات</a>
+    <a href="../cart.html">سبد خرید</a>
+    <a href="../orders.html">سفارش‌های من</a>
+
+</nav>
+
+<div id="menu-overlay" class="menu-overlay"></div>
+
 
 
 
@@ -210,6 +231,7 @@
 </footer>
 <script src="../js/storage.js"></script>
 <script src="../js/product-detail.js"></script>
+<script src="../js/menu.js"></script>
 </body>
 </html>
 
