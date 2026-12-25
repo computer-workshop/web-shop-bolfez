@@ -22,64 +22,39 @@
         <p>در این قسمت می‌توانید سفارش‌های خود را مشاهده کنید.</p>
     </header>
 
-    <main class="orders-container">
+<main class="orders-container">
 
-        <h2>فهرست سفارش‌ها</h2>
+    <h2>فهرست سفارش‌ها</h2>
 
-        <div class="orders-table-wrapper">
+    <p id="orders-empty">
+        هنوز هیچ سفارشی ثبت نکرده‌اید.
+        <br>
+        <a href="./product.html">مشاهده محصولات</a>
+    </p>
 
-            <table class="orders-table">
+    <div class="orders-table-wrapper">
 
-                
-<tbody id="orders-list">
+        <table class="orders-table">
+            <thead>
+                <tr>
+                    <th>کد سفارش</th>
+                    <th>تاریخ</th>
+                    <th>محصولات</th>
+                    <th>مبلغ نهایی</th>
+                </tr>
+            </thead>
 
-    <!-- سفارش اول -->
-    <tr>
-        <td>1001</td>
-        <td>1405/09/15</td>
-        <td>
-            عسل طبیعی (2 عدد)
-            <br>
-            شیره انگور (1 عدد)
-        </td>
-        <td>2350 تومان</td>
-    </tr>
+            <tbody id="orders-list">
+            </tbody>
+        </table>
 
-    <!-- سفارش دوم -->
-    <tr>
-        <td>1002</td>
-        <td>1405/09/20</td>
-        <td>
-            مربا سیب (2 عدد)
-            <br>
-            ارده شکلاتی (1 عدد)
-        </td>
-        <td>1470 تومان</td>
-    </tr>
+    </div>
 
-</tbody>
+    <a href="./index.html" class="back-home">
+        بازگشت به صفحه اصلی
+    </a>
 
-
-                <tbody id="orders-list">
-
-                    <!-- ردیف‌های سفارش در فاز دوم با JavaScript ساخته می‌شوند -->
-
-                </tbody>
-
-            </table>
-
-            <!-- <p class="empty-orders">
-                هنوز هیچ سفارشی ثبت نکرده‌اید.
-            </p> -->
-
-        </div>
-
-        <a href="./index.html" class="back-home">
-            بازگشت به صفحه اصلی
-        </a>
-
-    </main>
-
+</main>
 
     
    
@@ -111,5 +86,8 @@
     </p>
 </center>
 </footer>
+
+<script src="./js/storage.js"></script>
+<script src="./js/orders.js"></script>
 </body>
 </html>
