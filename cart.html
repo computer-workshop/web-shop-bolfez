@@ -54,109 +54,53 @@
         </p>
 
         <!-- فهرست محصولات -->
-        <section class="cart-items">
+      <!-- فهرست محصولات سبد خرید -->
+<section class="cart-items" id="cart-items">
+</section>
 
-            <div class="cart-item">
-
-                <img src="./images/pic1.webp"
-                     alt="شیره انگور"
-                     class="cart-product-image">
-
-                <div class="cart-product-info">
-                    <h2>شیره انگور</h2>
-                    <p>قیمت واحد: ۱۸۰٬۰۰۰ تومان</p>
-                </div>
-
-                <div class="quantity-box">
-                    <button type="button">−</button>
-                    <span>۲</span>
-                    <button type="button">+</button>
-                </div>
-
-                <div class="item-total">
-                    <strong>۳۶۰٬۰۰۰ تومان</strong>
-                </div>
-
-                <button type="button" class="remove-btn">
-                    حذف
-                </button>
-
-            </div>
-
-
-            <div class="cart-item">
-
-                <img src="./images/pic4.webp"
-                     alt="عسل طبیعی"
-                     class="cart-product-image">
-
-                <div class="cart-product-info">
-                    <h2>عسل طبیعی</h2>
-                    <p>قیمت واحد: ۲۵۰٬۰۰۰ تومان</p>
-                </div>
-
-                <div class="quantity-box">
-                    <button type="button">−</button>
-                    <span>۱</span>
-                    <button type="button">+</button>
-                </div>
-
-                <div class="item-total">
-                    <strong>۲۵۰٬۰۰۰ تومان</strong>
-                </div>
-
-                <button type="button" class="remove-btn">
-                    حذف
-                </button>
-
-            </div>
-
-        </section>
-
-
-        <!-- پیام سبد خالی؛ در فاز اول مخفی است -->
-        <section id="cart-empty">
-            <h2>سبد خرید شما خالی است!</h2>
-            <a href="./products.html">مشاهده محصولات</a>
-        </section>
+<!-- پیام سبد خالی -->
+<section id="cart-empty">
+    <h2>سبد خرید شما خالی است!</h2>
+    <a href="./index.html">مشاهده محصولات</a>
+</section>
 
 
         <!-- لینک ادامه خرید -->
-        <a href="./products.html" class="continue-shopping">
+        <a href="index.html" class="continue-shopping">
             ادامه خرید
         </a>
 
 
         <!-- خلاصه سفارش -->
-        <section class="order-summary">
+    <section class="order-summary">
 
-            <h2>خلاصه سفارش</h2>
+    <h2>خلاصه سفارش</h2>
 
-            <div class="summary-row">
-                <span>جمع کل محصولات:</span>
-                <span>۶۱۰٬۰۰۰ تومان</span>
-            </div>
+    <div class="summary-row">
+        <span>جمع کل محصولات:</span>
+        <span id="cart-subtotal">۰ تومان</span>
+    </div>
 
-            <div class="summary-row">
-                <span>هزینه ارسال:</span>
-                <span>۳۰٬۰۰۰ تومان</span>
-            </div>
+    <div class="summary-row">
+        <span>هزینه ارسال:</span>
+        <span id="shipping-cost">۰ تومان</span>
+    </div>
 
-            <div class="summary-row">
-                <span>تخفیف:</span>
-                <span>۴۰٬۰۰۰ تومان</span>
-            </div>
+    <div class="summary-row">
+        <span>تخفیف:</span>
+        <span id="discount">۰ تومان</span>
+    </div>
 
-            <div class="summary-row final-price">
-                <span>مبلغ نهایی:</span>
-                <strong>۶۰۰٬۰۰۰ تومان</strong>
-            </div>
+    <div class="summary-row final-price">
+        <span>مبلغ نهایی:</span>
+        <strong id="final-price">۰ تومان</strong>
+    </div>
 
-            <a href="./payment.html" class="payment-btn">
-                ادامه به پرداخت
-            </a>
+    <a href="./payment.html" class="payment-btn">
+        ادامه به پرداخت
+    </a>
 
-        </section>
+</section>
 
     </main>
 
@@ -199,7 +143,8 @@
 
 
 
-
+<script src="./js/storage.js"></script>
+<script src="./js/cart.js"></script>
 
 </body>
 </html>
