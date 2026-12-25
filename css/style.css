@@ -1,14 +1,99 @@
-.one {color: rgb(177, 5, 5); position: sticky; text-decoration: none ; border-radius: 10px;
+.one {
+    color: rgb(177, 5, 5);
     position: sticky;
     top: 0;
     z-index: 1000;
-   
-text-shadow: #222;
-     height: 50px;
-}
-.one a{  color: rgb(202, 15, 15); text-decoration: none; }
-.one a :hover{  color: rgb(68, 9, 9); text-decoration: none;}
+    text-decoration: none;
+    border-radius: 10px;
+    text-shadow: #222;
+    height: 50px;
 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+        background-color: transparent;
+}
+
+.one a {
+    color: rgb(202, 15, 15);
+    text-decoration: none;
+}
+
+.one a:hover {
+    color: rgb(68, 9, 9);
+    text-decoration: none;
+}
+
+/* دکمه سه خط */
+.menu-toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: rgb(177, 5, 5);
+    font-size: 30px;
+    cursor: pointer;
+    display: block;
+    padding: 0 8px;
+    z-index: 1002;
+}
+
+/* منوی سمت راست */
+.nav-main {
+    position: fixed;
+    top: 0;
+    right: -280px;
+    width: 260px;
+    height: 100vh;
+    background: white;
+    z-index: 2001;
+    padding: 65px 20px 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: right 0.3s ease;
+}
+
+.nav-main.active {
+    right: 0;
+}
+
+.nav-main a {
+    color: #49351f;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 8px;
+}
+
+.nav-main a:hover {
+    background: #edf2e7;
+    color: #425c24;
+}
+
+.close-menu {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    border: none;
+    background: transparent;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.menu-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(6, 76, 46, 0.35);
+    z-index: 2000;
+}
+
+.menu-overlay.active {
+    display: block;
+}
 .chinesh-tasavir{ display: flex;
     flex-direction: row;
     justify-content: center;
@@ -21,13 +106,13 @@ text-shadow: #222;
 
    .site-header {  color: blue; background-image: url(../images/header\ pic\ new.png); height: 268px ; border-radius: 35px ; margin-bottom: 80px;}
 .header1 {color: rgb(6, 6, 8);  font-size: 20px ;background-color: gold; height: 55px; width: 165px;  border-radius: 15px ;  
-   transition-duration: 0.3s; margin: 5px ;position: absolute; top: 70px; right: 50px;}
+   transition-duration: 0.3s; margin: 5px ;position: absolute; top: 90px; right: 50px;}
 .header2 { color: rgb(1, 1, 1);  font-size: 20px ;background-color: gold; height: 55px; width: 165px;  border-radius: 15px ; 
-   transition-duration: 0.3s; margin: 5px ; position: absolute; top: 137px; right: 50px;}
+   transition-duration: 0.3s; margin: 5px ; position: absolute; top: 157px; right: 50px;}
 .header3 {color: rgb(1, 1, 1);  font-size: 20px ; background-color: gold; height: 55px; width: 165px;  border-radius: 15px ;
-   transition-duration: 0.3s; margin: 5px ; position: absolute; top: 204px; right: 50px;}
+   transition-duration: 0.3s; margin: 5px ; position: absolute; top: 224px; right: 50px;}
 .header4 {color: rgb(3, 3, 4);  font-size: 20px ; background-color: gold; height: 55px; width: 165px;  border-radius: 15px ;
-   transition-duration: 0.3s; margin: 5px ; position: absolute; top: 271px; right: 50px;}
+   transition-duration: 0.3s; margin: 5px ; position: absolute; top: 291px; right: 50px;}
 
 
 
@@ -37,13 +122,13 @@ text-shadow: #222;
 
 
 .header1:hover { background-color: darkgoldenrod; height: 60px; width: 180px;  border-radius: 15px ;
-  transition-duration: 0.3s; color: rgb(255, 255, 255);  margin: 5px ;position: absolute; top: 70px; right: 50px;}
+  transition-duration: 0.3s; color: rgb(255, 255, 255);  margin: 5px ;position: absolute; top: 80px; right: 50px;}
 .header2:hover { background-color: darkgoldenrod; height: 60px; width: 180px;  border-radius: 15px ;
-  transition-duration: 0.3s; color: rgb(255, 255, 255); margin: 5px ; position: absolute; top: 137px; right: 50px; }
+  transition-duration: 0.3s; color: rgb(255, 255, 255); margin: 5px ; position: absolute; top: 147px; right: 50px; }
 .header3:hover { background-color: darkgoldenrod; height: 60px; width: 180px;  border-radius: 15px ;
-  transition-duration: 0.3s; color: rgb(255, 255, 255); margin: 5px ;position: absolute; top: 204px; right: 50px; }
+  transition-duration: 0.3s; color: rgb(255, 255, 255); margin: 5px ;position: absolute; top: 214px; right: 50px; }
 .header4:hover { background-color:  darkgoldenrod;height: 60px; width: 180px;  border-radius: 15px ;
- transition-duration: 0.3s; color: rgb(255, 255, 255);  margin: 5px ;  position: absolute; top: 271px; right: 50px;}
+ transition-duration: 0.3s; color: rgb(255, 255, 255);  margin: 5px ;  position: absolute; top: 281px; right: 50px;}
 
 
 
@@ -1773,3 +1858,9 @@ form button:hover {
         width: auto;
     }
 }
+
+
+
+
+
+
